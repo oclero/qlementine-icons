@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.17.1
+
+- Fix CI to install Dart Sass since Hugo does not include it anymore.
+
 ## v1.17.0
 
 12 new icons!
