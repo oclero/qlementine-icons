@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.17.0
+
+12 new icons!
+
+- Add icons:
+  - 16x16:
+    - Action: `lock-filled`.
+    - Animal: `hare`, `tortoise`.
+    - Misc: `ear-crossed`, `ear`, `function-constant`, `language`, `light-bulb`, `signature`.
+    - Navigation: `arrows-left-right`, `arrows-up-down`, `go-from-start`, `ui-panel-left-collapse`,`ui-panel-left-expand`,`ui-panel-right-collapse`,`ui-panel-right-expand`.
+
 ## v1.16.1
 
 - Fix `ui-panels` icons, which were not displayed correctly in the previous version.

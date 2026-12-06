@@ -1374,6 +1374,14 @@ icons:
   - edit
   - repeat
   - replicate
+- name: ear
+  path: 16/misc/ear.svg
+  tags:
+  - misc
+- name: ear-crossed
+  path: 16/misc/ear-crossed.svg
+  tags:
+  - misc
 - name: education
   path: 24/misc/education.svg
   tags:
@@ -1815,6 +1823,13 @@ icons:
   - math
   - misc
   - path
+- name: function-constant
+  path: 16/misc/function-constant.svg
+  tags:
+  - curve
+  - math
+  - misc
+  - path
 - name: function-curve
   path: 16/misc/function-curve.svg
   tags:
@@ -2077,6 +2092,10 @@ icons:
   - direction
   - left
   - navigation
+- name: go-from-start
+  path: 16/navigation/go-from-start.svg
+  tags:
+  - navigation
 - name: go-last
   path: 16/navigation/go-last.svg
   tags:
@@ -2194,6 +2213,10 @@ icons:
   - rock
   - rock n roll
   - sign
+- name: hare
+  path: 16/animal/hare.svg
+  tags:
+  - animal
 - name: harmonica
   path: 16/instrument/harmonica.svg
   tags:
@@ -2536,6 +2559,10 @@ icons:
   - drums
   - instrument
   - percussion
+- name: language
+  path: 16/misc/language.svg
+  tags:
+  - misc
 - name: laptop
   path: 16/hardware/laptop.svg
   tags:
@@ -2651,6 +2678,10 @@ icons:
   - bookstore
   - misc
   - reading
+- name: light-bulb
+  path: 16/misc/light-bulb.svg
+  tags:
+  - misc
 - name: light-bulb-off
   path: 16/misc/light-bulb-off.svg
   tags:
@@ -2701,6 +2732,10 @@ icons:
   - password
   - secure
   - security
+- name: lock-filled
+  path: 16/action/lock-filled.svg
+  tags:
+  - action
 - name: lock-screen
   path: 16/action/lock-screen.svg
   tags:
@@ -4046,6 +4081,10 @@ icons:
   - mix
   - playback
   - random
+- name: signature
+  path: 16/misc/signature.svg
+  tags:
+  - misc
 - name: sitar
   path: 16/instrument/sitar.svg
   tags:
@@ -4570,6 +4609,10 @@ icons:
   - settings
   - tweak
   - wrench
+- name: tortoise
+  path: 16/animal/tortoise.svg
+  tags:
+  - animal
 - name: tracklist
   path: 16/misc/tracklist.svg
   tags:
@@ -4674,6 +4717,30 @@ icons:
   - outline
   - status
   - window
+- name: ui-panel-left-collapse
+  path: 16/navigation/ui-panel-left-collapse.svg
+  tags:
+  - chevron
+  - close
+  - collapse
+  - hide
+  - interface
+  - navigation
+  - outline
+  - sidebar
+  - window
+- name: ui-panel-left-expand
+  path: 16/navigation/ui-panel-left-expand.svg
+  tags:
+  - chevron
+  - expand
+  - interface
+  - navigation
+  - open
+  - outline
+  - show
+  - sidebar
+  - window
 - name: ui-panel-right
   path: 16/navigation/ui-panel-right.svg
   tags:
@@ -4682,6 +4749,30 @@ icons:
   - interface
   - navigation
   - outline
+  - window
+- name: ui-panel-right-collapse
+  path: 16/navigation/ui-panel-right-collapse.svg
+  tags:
+  - chevron
+  - close
+  - collapse
+  - hide
+  - interface
+  - navigation
+  - outline
+  - sidebar
+  - window
+- name: ui-panel-right-expand
+  path: 16/navigation/ui-panel-right-expand.svg
+  tags:
+  - chevron
+  - expand
+  - interface
+  - navigation
+  - open
+  - outline
+  - show
+  - sidebar
   - window
 - name: ui-panel-top
   path: 16/navigation/ui-panel-top.svg
