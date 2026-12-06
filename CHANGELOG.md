@@ -9,7 +9,7 @@
     - Action: `lock-filled`.
     - Animal: `hare`, `tortoise`.
     - Misc: `ear-crossed`, `ear`, `function-constant`, `language`, `light-bulb`, `signature`.
-    - Navigation: `arrows-left-right`, `arrows-up-down`, `go-from-start`.
+    - Navigation: `arrows-left-right`, `arrows-up-down`, `go-from-start`, `ui-panel-left-collapse`,`ui-panel-left-expand`,`ui-panel-right-collapse`,`ui-panel-right-expand`.
 
 ## v1.16.1
 
