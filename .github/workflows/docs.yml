@@ -19,6 +19,9 @@ jobs:
       - name: Check out
         uses: actions/checkout@v4
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v2
         with:
