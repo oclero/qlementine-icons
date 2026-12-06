@@ -149,6 +149,12 @@ This script will use the `scour` library to optimize SVG: stripping all unnecess
 
 Please do not run it on already optimized files, because the rounding will change the decimal count, and Git will see a modification.
 
+You may also specify the target folder and additional options when running the script.
+
+```sh
+optimize_svg_files.py /path/to/icons [--no-overwrite] [--color '#000']
+```
+
 ## Website
 
 The documentation/showcase website is made with `hugo`. You can see a local preview at <http://localhost:1313/qlementine-icons> by executing:
